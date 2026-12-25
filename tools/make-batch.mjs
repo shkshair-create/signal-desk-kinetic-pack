@@ -15,7 +15,7 @@ function write(cat, name, obj) {
 const ex = (await import(pathToFileURL(path.join(R, 'templates/explainer-b9/scene.js')).href)).default;
 const ty = (await import(pathToFileURL(path.join(R, 'typography/typo9.js')).href)).default;
 const el9 = (await import(pathToFileURL(path.join(R, 'elements/element9.js')).href)).default;
-const KINDS = ['hook-title','number-countup','quote-card','stop-start','step-list','timeline','comparison','source-card','end-card'];
+const KINDS = ['hook-title','number-countup','quote-card','stop-start','step-list','comparison','source-card','end-card'];
 const LOOKS = ['ink','red','paper','yellow','teal','gold','blue','green','pink'];
 for (const k of KINDS) for (const l of LOOKS) {
   const name = `explainer-${k}-${l}`;

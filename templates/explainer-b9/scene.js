@@ -97,7 +97,7 @@ export default {
     } else if (k === 'timeline') {
       const line = el('div', { width: '880px', height: '10px', background: c.muted, transformOrigin: '0 50%' }, body);
       (p.events || []).forEach((e, i) => {
-        const col = el('div', { display: 'flex', flexDirection: 'column', alignItems: 'center', gap: '16px', width: '880px', marginTop: i === 0 ? '-120px' : '0' }, body);
+        const col = el('div', { display: 'flex', flexDirection: 'column', alignItems: 'center', gap: '16px', width: '880px', marginTop: '0' }, body);
         el('div', { font: `400 96px/1 ${sans}`, color: i === p.events.length - 1 ? c.accent : c.text }, col, e[0]);
         el('div', { font: `500 44px/1.2 ${cond}`, color: c.muted, textTransform: 'uppercase', letterSpacing: '.06em' }, col, e[1]);
         add(col, 0.4 + i * 0.9, 0.5, 30);
