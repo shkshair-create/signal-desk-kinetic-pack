@@ -1,0 +1,71 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Kinetic Pack - motion graphics resources</title>
+<meta name="description" content="Free kinetic typography, animated objects, explainer scenes and backgrounds. Preview, search and download. MIT licence.">
+<link rel="preload" href="assets/site.css" as="style">
+<link rel="stylesheet" href="assets/site.css">
+<meta name="theme-color" content="#09090d">
+</head>
+<body>
+<div class="orbs" aria-hidden="true"><div class="orb a"></div><div class="orb b"></div><div class="orb c"></div></div>
+<div class="wrap">
+  <header class="top">
+    <div class="brand">Kinetic <b>Pack</b></div>
+    <nav class="navlinks"><a href="#library">Library</a><a href="#how">How to use</a><a href="https://github.com/shkshair-create/signal-desk-kinetic-pack" rel="noopener">Source</a></nav>
+  </header>
+
+  <section class="hero" aria-labelledby="h1">
+    <div class="kicker">Vertical first &middot; 9:16 &middot; transparent where useful</div>
+    <h1 id="h1" style="margin:0"><span class="loop" id="loop" aria-live="off">Stop scrolling</span></h1>
+    <p class="lead">Big kinetic type, animated objects, explainer scenes and film-look backgrounds. Preview, search and download each one. Edit the text and colours in a small JSON file.</p>
+    <a class="cta" href="#library">Browse <span id="total">0</span> items</a>
+  </section>
+
+  <section id="library" aria-label="Library">
+    <div class="tools glass">
+      <input id="q" class="search" type="search" placeholder="Search: stop, traffic light, serif, red&hellip;" aria-label="Search the library">
+      <div class="chips" role="group" aria-label="Filter by type">
+        <button class="chip" data-cat="all" aria-pressed="true">All</button>
+        <button class="chip" data-cat="explainer" aria-pressed="false">Explainers</button>
+        <button class="chip" data-cat="text" aria-pressed="false">Kinetic text</button>
+        <button class="chip" data-cat="object" aria-pressed="false">Objects</button>
+        <button class="chip" data-cat="background" aria-pressed="false">Backgrounds</button>
+      </div>
+    </div>
+    <p class="count" id="count">Loading the library&hellip;</p>
+    <div class="grid" id="grid"></div>
+    <button class="btn ghost more" id="more" hidden>Show more</button>
+    <p class="note" id="catcount"></p>
+  </section>
+
+  <section id="how" class="glass" style="margin-top:34px;padding:22px">
+    <h2 style="margin:0 0 8px;font-size:20px">How to use</h2>
+    <ol class="note" style="font-size:15px;color:var(--ink);padding-left:20px;margin:0">
+      <li>Download a WebM clip. Drop it into your editor. Transparent clips keep their alpha channel.</li>
+      <li>Open its props file on GitHub to see the editable fields: text, colours, size, timing.</li>
+      <li>To make your own version, change the props and run the renderer from the repo (see the README).</li>
+    </ol>
+    <p class="note" style="margin:14px 0 0">Handles and names in the examples are placeholders such as @yourhandle. Replace them before publishing. Every clip is original work and licensed under MIT.</p>
+  </section>
+
+  <footer>
+    <p>Kinetic Pack &middot; MIT licence &middot; <a href="https://github.com/shkshair-create/signal-desk-kinetic-pack">Source on GitHub</a></p>
+  </footer>
+</div>
+
+<dialog id="dlg" aria-labelledby="pt">
+  <div class="sheet glass">
+    <div class="row"><strong id="pt" style="font-size:15px"></strong><button class="x" id="pclose" aria-label="Close preview">Close</button></div>
+    <video id="pv" controls playsinline loop preload="none" muted></video>
+    <div class="row">
+      <a class="btn" id="pdl" href="#" download>Download WebM</a>
+      <a class="btn ghost" id="pprops" href="#" target="_blank" rel="noopener">Props file</a>
+    </div>
+  </div>
+</dialog>
+<script src="assets/site.js" defer></script>
+</body>
+</html>

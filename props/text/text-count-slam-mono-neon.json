@@ -1,0 +1,13 @@
+{
+  "text": "SLOW DOWN|THEN SHARE",
+  "effect": "count-slam",
+  "font": "mono",
+  "colorKey": "text",
+  "color": "#39FF14",
+  "hi": "#39FF14",
+  "hiWords": "",
+  "size": 150,
+  "sub": "",
+  "target": 0,
+  "prefix": ""
+}

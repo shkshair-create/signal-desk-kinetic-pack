@@ -1,0 +1,59 @@
+{
+  "kind": "source-card",
+  "look": "red",
+  "kicker": "Kinetic Pack",
+  "title": "Read the whole|story first",
+  "hi": "whole",
+  "big": "34%",
+  "label": "Example figure, replace with a sourced number",
+  "quote": "We will know more once the full report is out.",
+  "who": "Name of speaker, role (placeholder)",
+  "lines": [
+    "Stop.",
+    "Check the source.",
+    "Then share."
+  ],
+  "steps": [
+    [
+      "Check the date",
+      "Is this from this week?"
+    ],
+    [
+      "Find the source",
+      "Who published it first?"
+    ],
+    [
+      "Compare",
+      "Do two sources agree?"
+    ]
+  ],
+  "events": [
+    [
+      "2021",
+      "First report"
+    ],
+    [
+      "2023",
+      "Figures revised"
+    ],
+    [
+      "2025",
+      "New data published"
+    ]
+  ],
+  "claim": "Claim seen online",
+  "checked": "What the record shows",
+  "claimA": [
+    "Everyone agrees",
+    "Shared by many accounts"
+  ],
+  "checkedA": [
+    "Two sources disagree",
+    "The record shows a smaller figure"
+  ],
+  "srcName": "Name of publication (placeholder)",
+  "srcMeta": "Published date, page or report title",
+  "srcNote": "Link the original in the caption",
+  "handle": "@yourhandle",
+  "cta": "Follow for the checked version"
+}

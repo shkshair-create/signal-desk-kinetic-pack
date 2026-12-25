@@ -1,0 +1,13 @@
+{
+  "text": "STOP SCROLLING|THINK FIRST",
+  "effect": "line-blur-in",
+  "font": "poster",
+  "colorKey": "text",
+  "color": "#FFFFFF",
+  "hi": "#39FF14",
+  "hiWords": "",
+  "size": 150,
+  "sub": "",
+  "target": 0,
+  "prefix": ""
+}
