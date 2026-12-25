@@ -42,13 +42,14 @@
 
   function render(reset) {
     const list = visible();
+    const filtered = state.cat !== 'all' || !!state.q;
+    const total = filtered || !state.index ? list.length : state.index.total;
     if (reset) { grid.innerHTML = ''; state.shown = 0; }
     const next = list.slice(state.shown, state.shown + 48);
     grid.insertAdjacentHTML('beforeend', next.map(card).join(''));
     state.shown += next.length;
-    more.hidden = state.shown >= list.length;
-    const total = (state.cat === 'all' && !state.q && state.index) ? state.index.total : list.length;
-    count.textContent = `Showing ${state.shown} of ${total} items` + (list.length !== total ? ` (${list.length} match)` : '');
+    more.hidden = state.shown >= total;
+    count.textContent = `Showing ${state.shown} of ${total} ${filtered ? 'matches' : 'items'}`;
     if (!list.length) grid.innerHTML = '<p class="note">Nothing matches that search yet.</p>';
   }
 
