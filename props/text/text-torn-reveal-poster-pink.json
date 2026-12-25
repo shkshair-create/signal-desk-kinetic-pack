@@ -1,0 +1,13 @@
+{
+  "text": "STOP SCROLLING|THINK FIRST",
+  "effect": "torn-reveal",
+  "font": "poster",
+  "colorKey": "text",
+  "color": "#FF5FA2",
+  "hi": "#39FF14",
+  "hiWords": "",
+  "size": 150,
+  "sub": "",
+  "target": 0,
+  "prefix": ""
+}

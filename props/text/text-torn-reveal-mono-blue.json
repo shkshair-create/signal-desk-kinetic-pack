@@ -1,0 +1,13 @@
+{
+  "text": "SLOW DOWN|THEN SHARE",
+  "effect": "torn-reveal",
+  "font": "mono",
+  "colorKey": "text",
+  "color": "#3A86FF",
+  "hi": "#39FF14",
+  "hiWords": "",
+  "size": 150,
+  "sub": "",
+  "target": 0,
+  "prefix": ""
+}

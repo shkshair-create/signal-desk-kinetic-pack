@@ -25,7 +25,7 @@ for (const k of KINDS) for (const l of LOOKS) {
 const EFFECTS = ['word-slam','serif-mix','line-blur-in','stop-start','torn-reveal','count-slam'];
 const FONTS = ['poster','condensed','serif','mono'];
 const PHRASES = ['STOP SCROLLING|THINK FIRST','ONE NO|BEATS TEN YESES','CHECK THE|SOURCE FIRST','SLOW DOWN|THEN SHARE'];
-const COLS = { white: '#FFFFFF', red: '#E0242B', yellow: '#FFD60A', neon: '#39FF14' };
+const COLS = { white: '#FFFFFF', red: '#E0242B', yellow: '#FFD60A', neon: '#39FF14', teal: '#2EC4B6', blue: '#3A86FF', pink: '#FF5FA2' };
 for (const e of EFFECTS) FONTS.forEach((f, fi) => Object.entries(COLS).forEach(([cn, hex]) => {
   const name = `text-${e}-${f}-${cn}`;
   const props = write('text', name, { ...ty.defaults, text: PHRASES[fi], effect: e, font: f, color: hex, hi: '#39FF14' });

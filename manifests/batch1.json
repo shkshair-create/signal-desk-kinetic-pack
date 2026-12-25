@@ -304,6 +304,17 @@
   "H": 1920,
   "fps": 30,
   "formats": "webm",
+  "props": "props/text/text-word-slam-poster-teal.json",
+  "out": "/workspace/agent/signal-desk-kinetic-pack-2026-12-25/docs/media/text",
+  "name": "text-word-slam-poster-teal",
+  "cat": "text"
+ },
+ {
+  "scene": "typography/typo9.js",
+  "W": 1080,
+  "H": 1920,
+  "fps": 30,
+  "formats": "webm",
   "props": "props/text/text-word-slam-condensed-white.json",
   "out": "/workspace/agent/signal-desk-kinetic-pack-2026-12-25/docs/media/text",
   "name": "text-word-slam-condensed-white",
@@ -326,6 +337,17 @@
   "H": 1920,
   "fps": 30,
   "formats": "webm",
+  "props": "props/text/text-word-slam-condensed-pink.json",
+  "out": "/workspace/agent/signal-desk-kinetic-pack-2026-12-25/docs/media/text",
+  "name": "text-word-slam-condensed-pink",
+  "cat": "text"
+ },
+ {
+  "scene": "typography/typo9.js",
+  "W": 1080,
+  "H": 1920,
+  "fps": 30,
+  "formats": "webm",
   "props": "props/text/text-word-slam-serif-yellow.json",
   "out": "/workspace/agent/signal-desk-kinetic-pack-2026-12-25/docs/media/text",
   "name": "text-word-slam-serif-yellow",
@@ -337,9 +359,31 @@
   "H": 1920,
   "fps": 30,
   "formats": "webm",
+  "props": "props/text/text-word-slam-serif-blue.json",
+  "out": "/workspace/agent/signal-desk-kinetic-pack-2026-12-25/docs/media/text",
+  "name": "text-word-slam-serif-blue",
+  "cat": "text"
+ },
+ {
+  "scene": "typography/typo9.js",
+  "W": 1080,
+  "H": 1920,
+  "fps": 30,
+  "formats": "webm",
   "props": "props/text/text-word-slam-mono-red.json",
   "out": "/workspace/agent/signal-desk-kinetic-pack-2026-12-25/docs/media/text",
   "name": "text-word-slam-mono-red",
+  "cat": "text"
+ },
+ {
+  "scene": "typography/typo9.js",
+  "W": 1080,
+  "H": 1920,
+  "fps": 30,
+  "formats": "webm",
+  "props": "props/text/text-word-slam-mono-teal.json",
+  "out": "/workspace/agent/signal-desk-kinetic-pack-2026-12-25/docs/media/text",
+  "name": "text-word-slam-mono-teal",
   "cat": "text"
  },
  {
@@ -370,6 +414,17 @@
   "H": 1920,
   "fps": 30,
   "formats": "webm",
+  "props": "props/text/text-serif-mix-poster-pink.json",
+  "out": "/workspace/agent/signal-desk-kinetic-pack-2026-12-25/docs/media/text",
+  "name": "text-serif-mix-poster-pink",
+  "cat": "text"
+ },
+ {
+  "scene": "typography/typo9.js",
+  "W": 1080,
+  "H": 1920,
+  "fps": 30,
+  "formats": "webm",
   "props": "props/text/text-serif-mix-condensed-yellow.json",
   "out": "/workspace/agent/signal-desk-kinetic-pack-2026-12-25/docs/media/text",
   "name": "text-serif-mix-condensed-yellow",
@@ -381,9 +436,31 @@
   "H": 1920,
   "fps": 30,
   "formats": "webm",
+  "props": "props/text/text-serif-mix-condensed-blue.json",
+  "out": "/workspace/agent/signal-desk-kinetic-pack-2026-12-25/docs/media/text",
+  "name": "text-serif-mix-condensed-blue",
+  "cat": "text"
+ },
+ {
+  "scene": "typography/typo9.js",
+  "W": 1080,
+  "H": 1920,
+  "fps": 30,
+  "formats": "webm",
   "props": "props/text/text-serif-mix-serif-red.json",
   "out": "/workspace/agent/signal-desk-kinetic-pack-2026-12-25/docs/media/text",
   "name": "text-serif-mix-serif-red",
+  "cat": "text"
+ },
+ {
+  "scene": "typography/typo9.js",
+  "W": 1080,
+  "H": 1920,
+  "fps": 30,
+  "formats": "webm",
+  "props": "props/text/text-serif-mix-serif-teal.json",
+  "out": "/workspace/agent/signal-desk-kinetic-pack-2026-12-25/docs/media/text",
+  "name": "text-serif-mix-serif-teal",
   "cat": "text"
  },
  {
@@ -414,6 +491,17 @@
   "H": 1920,
   "fps": 30,
   "formats": "webm",
+  "props": "props/text/text-serif-mix-mono-pink.json",
+  "out": "/workspace/agent/signal-desk-kinetic-pack-2026-12-25/docs/media/text",
+  "name": "text-serif-mix-mono-pink",
+  "cat": "text"
+ },
+ {
+  "scene": "typography/typo9.js",
+  "W": 1080,
+  "H": 1920,
+  "fps": 30,
+  "formats": "webm",
   "props": "props/text/text-line-blur-in-poster-yellow.json",
   "out": "/workspace/agent/signal-desk-kinetic-pack-2026-12-25/docs/media/text",
   "name": "text-line-blur-in-poster-yellow",
@@ -425,9 +513,31 @@
   "H": 1920,
   "fps": 30,
   "formats": "webm",
+  "props": "props/text/text-line-blur-in-poster-blue.json",
+  "out": "/workspace/agent/signal-desk-kinetic-pack-2026-12-25/docs/media/text",
+  "name": "text-line-blur-in-poster-blue",
+  "cat": "text"
+ },
+ {
+  "scene": "typography/typo9.js",
+  "W": 1080,
+  "H": 1920,
+  "fps": 30,
+  "formats": "webm",
   "props": "props/text/text-line-blur-in-condensed-red.json",
   "out": "/workspace/agent/signal-desk-kinetic-pack-2026-12-25/docs/media/text",
   "name": "text-line-blur-in-condensed-red",
+  "cat": "text"
+ },
+ {
+  "scene": "typography/typo9.js",
+  "W": 1080,
+  "H": 1920,
+  "fps": 30,
+  "formats": "webm",
+  "props": "props/text/text-line-blur-in-condensed-teal.json",
+  "out": "/workspace/agent/signal-desk-kinetic-pack-2026-12-25/docs/media/text",
+  "name": "text-line-blur-in-condensed-teal",
   "cat": "text"
  },
  {
@@ -458,6 +568,17 @@
   "H": 1920,
   "fps": 30,
   "formats": "webm",
+  "props": "props/text/text-line-blur-in-serif-pink.json",
+  "out": "/workspace/agent/signal-desk-kinetic-pack-2026-12-25/docs/media/text",
+  "name": "text-line-blur-in-serif-pink",
+  "cat": "text"
+ },
+ {
+  "scene": "typography/typo9.js",
+  "W": 1080,
+  "H": 1920,
+  "fps": 30,
+  "formats": "webm",
   "props": "props/text/text-line-blur-in-mono-yellow.json",
   "out": "/workspace/agent/signal-desk-kinetic-pack-2026-12-25/docs/media/text",
   "name": "text-line-blur-in-mono-yellow",
@@ -469,9 +590,31 @@
   "H": 1920,
   "fps": 30,
   "formats": "webm",
+  "props": "props/text/text-line-blur-in-mono-blue.json",
+  "out": "/workspace/agent/signal-desk-kinetic-pack-2026-12-25/docs/media/text",
+  "name": "text-line-blur-in-mono-blue",
+  "cat": "text"
+ },
+ {
+  "scene": "typography/typo9.js",
+  "W": 1080,
+  "H": 1920,
+  "fps": 30,
+  "formats": "webm",
   "props": "props/text/text-stop-start-poster-red.json",
   "out": "/workspace/agent/signal-desk-kinetic-pack-2026-12-25/docs/media/text",
   "name": "text-stop-start-poster-red",
+  "cat": "text"
+ },
+ {
+  "scene": "typography/typo9.js",
+  "W": 1080,
+  "H": 1920,
+  "fps": 30,
+  "formats": "webm",
+  "props": "props/text/text-stop-start-poster-teal.json",
+  "out": "/workspace/agent/signal-desk-kinetic-pack-2026-12-25/docs/media/text",
+  "name": "text-stop-start-poster-teal",
   "cat": "text"
  },
  {
@@ -502,6 +645,17 @@
   "H": 1920,
   "fps": 30,
   "formats": "webm",
+  "props": "props/text/text-stop-start-condensed-pink.json",
+  "out": "/workspace/agent/signal-desk-kinetic-pack-2026-12-25/docs/media/text",
+  "name": "text-stop-start-condensed-pink",
+  "cat": "text"
+ },
+ {
+  "scene": "typography/typo9.js",
+  "W": 1080,
+  "H": 1920,
+  "fps": 30,
+  "formats": "webm",
   "props": "props/text/text-stop-start-serif-yellow.json",
   "out": "/workspace/agent/signal-desk-kinetic-pack-2026-12-25/docs/media/text",
   "name": "text-stop-start-serif-yellow",
@@ -513,9 +667,31 @@
   "H": 1920,
   "fps": 30,
   "formats": "webm",
+  "props": "props/text/text-stop-start-serif-blue.json",
+  "out": "/workspace/agent/signal-desk-kinetic-pack-2026-12-25/docs/media/text",
+  "name": "text-stop-start-serif-blue",
+  "cat": "text"
+ },
+ {
+  "scene": "typography/typo9.js",
+  "W": 1080,
+  "H": 1920,
+  "fps": 30,
+  "formats": "webm",
   "props": "props/text/text-stop-start-mono-red.json",
   "out": "/workspace/agent/signal-desk-kinetic-pack-2026-12-25/docs/media/text",
   "name": "text-stop-start-mono-red",
+  "cat": "text"
+ },
+ {
+  "scene": "typography/typo9.js",
+  "W": 1080,
+  "H": 1920,
+  "fps": 30,
+  "formats": "webm",
+  "props": "props/text/text-stop-start-mono-teal.json",
+  "out": "/workspace/agent/signal-desk-kinetic-pack-2026-12-25/docs/media/text",
+  "name": "text-stop-start-mono-teal",
   "cat": "text"
  },
  {
@@ -546,6 +722,17 @@
   "H": 1920,
   "fps": 30,
   "formats": "webm",
+  "props": "props/text/text-torn-reveal-poster-pink.json",
+  "out": "/workspace/agent/signal-desk-kinetic-pack-2026-12-25/docs/media/text",
+  "name": "text-torn-reveal-poster-pink",
+  "cat": "text"
+ },
+ {
+  "scene": "typography/typo9.js",
+  "W": 1080,
+  "H": 1920,
+  "fps": 30,
+  "formats": "webm",
   "props": "props/text/text-torn-reveal-condensed-yellow.json",
   "out": "/workspace/agent/signal-desk-kinetic-pack-2026-12-25/docs/media/text",
   "name": "text-torn-reveal-condensed-yellow",
@@ -557,9 +744,31 @@
   "H": 1920,
   "fps": 30,
   "formats": "webm",
+  "props": "props/text/text-torn-reveal-condensed-blue.json",
+  "out": "/workspace/agent/signal-desk-kinetic-pack-2026-12-25/docs/media/text",
+  "name": "text-torn-reveal-condensed-blue",
+  "cat": "text"
+ },
+ {
+  "scene": "typography/typo9.js",
+  "W": 1080,
+  "H": 1920,
+  "fps": 30,
+  "formats": "webm",
   "props": "props/text/text-torn-reveal-serif-red.json",
   "out": "/workspace/agent/signal-desk-kinetic-pack-2026-12-25/docs/media/text",
   "name": "text-torn-reveal-serif-red",
+  "cat": "text"
+ },
+ {
+  "scene": "typography/typo9.js",
+  "W": 1080,
+  "H": 1920,
+  "fps": 30,
+  "formats": "webm",
+  "props": "props/text/text-torn-reveal-serif-teal.json",
+  "out": "/workspace/agent/signal-desk-kinetic-pack-2026-12-25/docs/media/text",
+  "name": "text-torn-reveal-serif-teal",
   "cat": "text"
  },
  {
@@ -590,6 +799,17 @@
   "H": 1920,
   "fps": 30,
   "formats": "webm",
+  "props": "props/text/text-torn-reveal-mono-pink.json",
+  "out": "/workspace/agent/signal-desk-kinetic-pack-2026-12-25/docs/media/text",
+  "name": "text-torn-reveal-mono-pink",
+  "cat": "text"
+ },
+ {
+  "scene": "typography/typo9.js",
+  "W": 1080,
+  "H": 1920,
+  "fps": 30,
+  "formats": "webm",
   "props": "props/text/text-count-slam-poster-yellow.json",
   "out": "/workspace/agent/signal-desk-kinetic-pack-2026-12-25/docs/media/text",
   "name": "text-count-slam-poster-yellow",
@@ -601,9 +821,31 @@
   "H": 1920,
   "fps": 30,
   "formats": "webm",
+  "props": "props/text/text-count-slam-poster-blue.json",
+  "out": "/workspace/agent/signal-desk-kinetic-pack-2026-12-25/docs/media/text",
+  "name": "text-count-slam-poster-blue",
+  "cat": "text"
+ },
+ {
+  "scene": "typography/typo9.js",
+  "W": 1080,
+  "H": 1920,
+  "fps": 30,
+  "formats": "webm",
   "props": "props/text/text-count-slam-condensed-red.json",
   "out": "/workspace/agent/signal-desk-kinetic-pack-2026-12-25/docs/media/text",
   "name": "text-count-slam-condensed-red",
+  "cat": "text"
+ },
+ {
+  "scene": "typography/typo9.js",
+  "W": 1080,
+  "H": 1920,
+  "fps": 30,
+  "formats": "webm",
+  "props": "props/text/text-count-slam-condensed-teal.json",
+  "out": "/workspace/agent/signal-desk-kinetic-pack-2026-12-25/docs/media/text",
+  "name": "text-count-slam-condensed-teal",
   "cat": "text"
  },
  {
@@ -634,9 +876,31 @@
   "H": 1920,
   "fps": 30,
   "formats": "webm",
+  "props": "props/text/text-count-slam-serif-pink.json",
+  "out": "/workspace/agent/signal-desk-kinetic-pack-2026-12-25/docs/media/text",
+  "name": "text-count-slam-serif-pink",
+  "cat": "text"
+ },
+ {
+  "scene": "typography/typo9.js",
+  "W": 1080,
+  "H": 1920,
+  "fps": 30,
+  "formats": "webm",
   "props": "props/text/text-count-slam-mono-yellow.json",
   "out": "/workspace/agent/signal-desk-kinetic-pack-2026-12-25/docs/media/text",
   "name": "text-count-slam-mono-yellow",
+  "cat": "text"
+ },
+ {
+  "scene": "typography/typo9.js",
+  "W": 1080,
+  "H": 1920,
+  "fps": 30,
+  "formats": "webm",
+  "props": "props/text/text-count-slam-mono-blue.json",
+  "out": "/workspace/agent/signal-desk-kinetic-pack-2026-12-25/docs/media/text",
+  "name": "text-count-slam-mono-blue",
   "cat": "text"
  },
  {
