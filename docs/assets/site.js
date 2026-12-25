@@ -47,7 +47,8 @@
     grid.insertAdjacentHTML('beforeend', next.map(card).join(''));
     state.shown += next.length;
     more.hidden = state.shown >= list.length;
-    count.textContent = `Showing ${state.shown} of ${list.length} items` + (list.length !== state.items.length ? ` (filtered from ${state.items.length})` : '');
+    const total = (state.cat === 'all' && !state.q && state.index) ? state.index.total : list.length;
+    count.textContent = `Showing ${state.shown} of ${total} items` + (list.length !== total ? ` (${list.length} match)` : '');
     if (!list.length) grid.innerHTML = '<p class="note">Nothing matches that search yet.</p>';
   }
 

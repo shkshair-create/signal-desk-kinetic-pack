@@ -1,6 +1,11 @@
+@font-face{font-family:"KP Anton";src:url(fonts/Anton-400.woff2) format("woff2");font-weight:400;font-display:swap}
+@font-face{font-family:"KP Barlow";src:url(fonts/BarlowCondensed-800.woff2) format("woff2");font-weight:800;font-display:swap}
+@font-face{font-family:"KP Inter";src:url(fonts/Inter-Variable.woff2) format("woff2");font-weight:100 900;font-display:swap}
+@font-face{font-family:"KP Serif";src:url(fonts/NotoSerifDisplay-Italic-latin.ttf) format("truetype");font-style:italic;font-weight:400;font-display:swap}
 :root{--bg:#09090d;--ink:#f6f6f8;--muted:#9a9aa8;--acc:#39ff14;--red:#ff3b4e;--yel:#ffd60a;--glass:rgba(255,255,255,.065);--line:rgba(255,255,255,.12)}
 *{box-sizing:border-box}
-html,body{margin:0;background:var(--bg);color:var(--ink);font:400 16px/1.5 "Inter",system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;-webkit-font-smoothing:antialiased}
+html{background:var(--bg)}
+html,body{margin:0;color:var(--ink);font:400 16px/1.5 "KP Inter","Inter",system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;-webkit-font-smoothing:antialiased}
 body{min-height:100vh;overflow-x:hidden}
 a{color:inherit}
 .orbs{position:fixed;inset:0;z-index:-1;pointer-events:none;overflow:hidden}
@@ -11,16 +16,16 @@ a{color:inherit}
 @keyframes float{from{transform:translate(0,0) scale(1)}to{transform:translate(4vw,6vh) scale(1.12)}}
 .wrap{max-width:1180px;margin:0 auto;padding:0 18px}
 header.top{display:flex;align-items:center;justify-content:space-between;padding:16px 0}
-.brand{font:700 15px/1 "Barlow Condensed","Arial Narrow",sans-serif;letter-spacing:.14em;text-transform:uppercase}
+.brand{font:800 15px/1 "KP Barlow","Barlow Condensed","Arial Narrow",sans-serif;letter-spacing:.14em;text-transform:uppercase}
 .brand b{color:var(--acc)}
 .navlinks a{margin-left:16px;font-size:14px;color:var(--muted);text-decoration:none}
 .navlinks a:hover{color:var(--ink)}
 .hero{padding:28px 0 34px;text-align:center}
 .kicker{font:600 13px/1 ui-monospace,"JetBrains Mono",Menlo,monospace;letter-spacing:.18em;text-transform:uppercase;color:var(--acc)}
-.loop{display:block;margin:18px auto 0;font:400 clamp(54px,13vw,132px)/.95 "Anton","Barlow Condensed",Impact,sans-serif;text-transform:uppercase;letter-spacing:.005em;min-height:1.9em}
+.loop{display:block;margin:18px auto 0;font:400 clamp(54px,13vw,132px)/.95 "KP Anton","Anton","Barlow Condensed",Impact,sans-serif;text-transform:uppercase;letter-spacing:.005em;min-height:1.9em}
 .loop.hit{animation:slam .55s cubic-bezier(.2,.9,.25,1) both}
-.loop em{font:italic 400 1.15em/1 "Noto Serif Display",Georgia,serif;text-transform:none;color:var(--red);letter-spacing:0}
-@keyframes slam{from{transform:scale(1.55);filter:blur(12px);opacity:0}to{transform:none;filter:none;opacity:1}}
+.loop em{font:italic 400 1.15em/1 "KP Serif","Noto Serif Display",Georgia,serif;text-transform:none;color:var(--red);letter-spacing:0}
+@keyframes slam{from{transform:scale(1.18);filter:blur(8px);opacity:.45}to{transform:none;filter:none;opacity:1}}
 .lead{max-width:600px;margin:18px auto 0;color:var(--muted)}
 .cta{display:inline-flex;gap:8px;align-items:center;margin-top:20px;padding:12px 18px;border-radius:999px;background:var(--acc);color:#05110a;font-weight:700;text-decoration:none}
 .glass{background:var(--glass);border:1px solid var(--line);border-radius:18px;backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px)}
