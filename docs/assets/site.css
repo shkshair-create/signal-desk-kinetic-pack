@@ -59,3 +59,4 @@ footer a{color:var(--ink)}
 .note{font-size:13px;color:var(--muted)}
 @media (min-width:720px){.grid{grid-template-columns:repeat(auto-fill,minmax(190px,1fr))}}
 @media (prefers-reduced-motion:reduce){.orb{animation:none}.loop.hit{animation:none}}
+@media (prefers-reduced-motion:reduce){.loop.hit,.orbs *{animation:none!important}}
