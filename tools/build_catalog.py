@@ -36,12 +36,10 @@ def poster(src, dst, cat, dur, w, h):
     t = min(1.6, max(0.3, dur * 0.45))
     tw = 360
     th = int(round(tw * h / w / 2) * 2)
-    bg = '#16161f'
-    # simpler and robust: decode with alpha, flatten on the card colour, scale
-    cmd = ['ffmpeg', '-v', 'error', '-y', '-c:v', 'libvpx-vp9', '-ss', f'{t:.2f}', '-i', src,
-           '-f', 'lavfi', '-i', f'color=c={bg}:s={w}x{h}',
-           '-filter_complex', f'[1:v][0:v]overlay=shortest=1,scale={tw}:-2,format=yuvj420p',
-           '-frames:v', '1', '-q:v', '5', dst]
+    # Default decoder with the seek after the input: the forced libvpx decoder returned blank
+    # frames at some seek points. Transparent areas decode as dark, which suits the dark card.
+    cmd = ['ffmpeg', '-v', 'error', '-y', '-i', src, '-ss', f'{t:.2f}', '-frames:v', '1',
+           '-vf', f'scale={tw}:-2,format=yuvj420p', '-q:v', '5', dst]
     r = subprocess.run(cmd, capture_output=True, text=True, timeout=120)
     return r.returncode == 0 and os.path.exists(dst)
 
